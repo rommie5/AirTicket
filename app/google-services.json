@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500991874138",
+    "project_id": "airticket-123",
+    "storage_bucket": "airticket-123.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500991874138:android:9535c55bcf4fc4e2f5f463",
+        "android_client_info": {
+          "package_name": "com.example.airticket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv7iQr-HFIW5-3Mc5xIIOUIG01G1nEixo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
